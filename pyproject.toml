@@ -1,0 +1,22 @@
+[project]
+name = "bub-plugin"
+version = "0.1.0"
+description = "Plugin workspace for the bub ecosystem"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bub",
+    "bub-search",
+    "bub-schedule-sqlite",
+]
+
+[project.urls]
+Repository = "https://github.com/Blickwinkle262/bub-plugin"
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+bub = { git = "https://github.com/bubbuild/bub.git" }
+bub-search = { workspace = true }
+bub-schedule-sqlite = { workspace = true }

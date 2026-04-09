@@ -1,0 +1,24 @@
+[project]
+name = "bub-search"
+version = "0.1.0"
+description = "Multi-provider search tools for Bub"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "bub",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+]
+
+[project.entry-points.bub]
+search = "bub_search.plugin:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

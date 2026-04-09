@@ -1,0 +1,18 @@
+[project]
+name = "bub-schedule-sqlite"
+version = "0.1.0"
+description = "SQLite-backed scheduling tools for Bub"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "apscheduler>=3.11.2",
+    "bub",
+    "pydantic>=2.0.0",
+]
+
+[project.entry-points.bub]
+schedule-sqlite = "bub_schedule_sqlite.plugin:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"

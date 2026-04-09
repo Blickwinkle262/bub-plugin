@@ -1,0 +1,2 @@
+"""bub-search package."""
+
