@@ -23,7 +23,7 @@ class SearchSettings(BaseSettings):
 
     summarize_enabled: bool = Field(default=True)
     summarize_api_key: str | None = None
-    summarize_api_base: str = DEFAULT_SUMMARIZE_API_BASE
+    summarize_api_base: str | None = None
     summarize_model: str | None = None
     summarize_timeout_seconds: int = Field(default=20, ge=1, le=120)
     summarize_max_tokens: int = Field(default=600, ge=64, le=4096)
@@ -71,8 +71,4 @@ class SearchSettings(BaseSettings):
     def summarize_ready(self) -> tuple[bool, str | None]:
         if not self.summarize_enabled:
             return False, "disabled"
-        if not self.summarize_api_key:
-            return False, "missing BUB_SEARCH_SUMMARIZE_API_KEY"
-        if not self.summarize_model:
-            return False, "missing BUB_SEARCH_SUMMARIZE_MODEL"
         return True, None

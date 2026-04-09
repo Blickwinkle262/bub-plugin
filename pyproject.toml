@@ -8,6 +8,7 @@ dependencies = [
     "bub",
     "bub-search",
     "bub-schedule-sqlite",
+    "bub-deepresearch",
 ]
 
 [project.urls]
@@ -20,3 +21,4 @@ members = ["packages/*"]
 bub = { git = "https://github.com/bubbuild/bub.git" }
 bub-search = { workspace = true }
 bub-schedule-sqlite = { workspace = true }
+bub-deepresearch = { workspace = true }

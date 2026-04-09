@@ -10,6 +10,7 @@ Repository: `https://github.com/Blickwinkle262/bub-plugin`
 | -------------------------------------- | ---------------------- | ----------------------------------------------------------------------- |
 | `packages/bub-search`                  | `search`               | Provides unified web search tools: `web.search`, `web.search.json`.    |
 | `packages/bub-schedule-sqlite`         | `schedule-sqlite`      | Provides SQLite-backed scheduling channel/tools powered by APScheduler. |
+| `packages/bub-deepresearch`            | `deepresearch`         | Provides auto deep research with workspace KB fallback and SQLite audit. |
 
 ## Prerequisites
 
@@ -29,6 +30,7 @@ Examples:
 ```bash
 uv pip install "git+https://github.com/Blickwinkle262/bub-plugin.git#subdirectory=packages/bub-search"
 uv pip install "git+https://github.com/Blickwinkle262/bub-plugin.git#subdirectory=packages/bub-schedule-sqlite"
+uv pip install "git+https://github.com/Blickwinkle262/bub-plugin.git#subdirectory=packages/bub-deepresearch"
 ```
 
 ## Development Setup

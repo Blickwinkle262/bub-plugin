@@ -1,0 +1,22 @@
+[project]
+name = "bub-deepresearch"
+version = "0.1.0"
+description = "Deep research plugin for Bub with workspace KB and audit trail"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "bub",
+    "bub-search",
+]
+
+[project.entry-points.bub]
+deepresearch = "bub_deepresearch.plugin:main"
+
+[build-system]
+requires = ["uv_build>=0.9.7,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

@@ -60,10 +60,19 @@ All env variables use `BUB_SEARCH_` prefix.
 - `BUB_SEARCH_SUMMARIZE_ENABLED` (default: `true`)
 - `BUB_SEARCH_SUMMARIZE_API_KEY`
 - `BUB_SEARCH_SUMMARIZE_MODEL`
-- `BUB_SEARCH_SUMMARIZE_API_BASE` (default: `https://api.openai.com/v1`)
+- `BUB_SEARCH_SUMMARIZE_API_BASE` (optional)
 - `BUB_SEARCH_SUMMARIZE_TIMEOUT_SECONDS` (default: `20`)
 - `BUB_SEARCH_SUMMARIZE_MAX_TOKENS` (default: `600`)
 - `BUB_SEARCH_SUMMARIZE_REQUIRE_JSON` (default: `false`)
+
+If summarize-specific variables are omitted, `bub-search` falls back to Bub runtime defaults:
+
+- `BUB_MODEL`
+- `BUB_API_KEY`
+- `BUB_API_BASE`
+- `BUB_API_FORMAT` (`completion` | `messages` | `responses`)
+
+When both summarize-specific and Bub-default values are set, summarize-specific values take precedence.
 
 When summarize succeeds, `web.search` returns a concise summary output.
 When summarize fails or times out, `web.search` falls back to full search text output.
